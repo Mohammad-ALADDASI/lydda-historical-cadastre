@@ -1,4 +1,4 @@
-# Lydda / al-Lidd (????) � Historical cadastral reconstruction
+# Lydda / al-Lidd (اللد) · Historical cadastral reconstruction
 
 By Mohammad O. ALADDASI
 
