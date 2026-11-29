@@ -1,0 +1,7 @@
+source_id,working_label,date_status,catalogue_record,rights_status,decision
+S01,Survey of Palestine Lydda-Ramle October 1930,Filename only,TBC,Rights unclear,Withhold raster and derivatives
+S02,Survey of Palestine Lydda-Jaffa 1938,Filename only,TBC,Rights unclear,Withhold raster and derivatives
+S03,Historical aerial overlays 1 and 2,Unknown,TBC,Rights unclear,Withhold both images
+S04,Historical aerial overlay 3,Identical bytes to S01,TBC,Rights unclear,Withhold and resolve identity
+S05,Palestine Open Maps historical tiles,1940s working label,https://palopenmaps.org/,Rights unclear,Withhold cache and verify sheet-level source
+S06,GovMap modern reference layers,Export date TBC,https://www.govmap.gov.il/,Rights unclear,Withhold caches and exports until reviewed
